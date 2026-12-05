@@ -1,0 +1,8 @@
+# Exact npm package versions (not Python requirements syntax).
+dotenv@18.0.10
+express@5.3.0
+mongoose@9.13.2
+@types/express@5.0.6
+@types/node@26.6.11
+tsx@4.23.15
+typescript@7.0.2
